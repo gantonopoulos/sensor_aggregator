@@ -1,0 +1,29 @@
+# Rust / Cargo build artifacts
+/target/
+**/*.rs.bk
+# Note: keep Cargo.lock committed for applications/workspaces
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Mosquitto runtime data/logs
+deploy/mosquitto/data/
+deploy/mosquitto/log/
+
+# Frontend (when added)
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
